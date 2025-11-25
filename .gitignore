@@ -1,0 +1,8 @@
+build
+executable
+
+.vscode
+
+label_out.txt
+image_out.txt
+log_predictions-ci.txt

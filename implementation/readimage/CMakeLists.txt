@@ -1,0 +1,3 @@
+add_executable(readimage readimage.cpp)
+target_link_libraries(readimage PRIVATE eigen)
+target_compile_features(readimage PRIVATE cxx_std_20)
